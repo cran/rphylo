@@ -1,0 +1,34 @@
+# Citation for your package
+# This file defines how citation("your_package_name") works
+bibentry(bibtype = "Manual",
+         title = "{rphylo}: Phylogenetic analysis with dependent discrete models in R",
+         author = person(given=c("Vivain","G."),family="Li"),
+         year = "2026",
+         note = "R package version 0.1.0")
+
+bibentry(bibtype = "Article",
+         title = "Bayesian estimation of ancestral character states on phylogenies",
+         author = c(person(given="M.", family="Pagel"), person(given="A.",family="Meade"), person(given="D.", family="Barker")),
+         journal = "Systematic Biology",
+         volume = 53,
+         number = 5,
+         pages = "673-684",
+         year = 2004)
+
+bibentry(bibtype = "Article",
+         title = "Detecting correlated evolution on phylogenies: a general method for the comparative analysis of discrete characters",
+         author = c(person(given="M.", family="Pagel")),
+         journal = "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+         volume = 255,
+         number = 1342,
+         pages = "37-45",
+         year = 1994)
+
+bibentry(bibtype = "Article",
+         title = "Bayesian analysis of correlated evolution of discrete characters by reversible-jump Markov chain Monte Carlo",
+         author = c(person(given="M.", family="Pagel"), person(given="A.",family="Meade")),
+         journal = "The American Naturalist",
+         volume = 167,
+         number = 6,
+         pages = "808-825",
+         year = 2006)

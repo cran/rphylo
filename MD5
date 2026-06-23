@@ -1,0 +1,17 @@
+de226d624cdb268655f01f86a6d0f6b8 *DESCRIPTION
+cf0fe6778c292d64f965bbb8074dc023 *NAMESPACE
+a870b222b29d591414edd57e6593ad35 *R/func.R
+df50a3f3419c652b99255ecc99a756de *README.md
+6b4d4fcf7033be6a50a52ef54f5ede93 *data/tdata.rda
+c96cec5636bd2e81493ad9a6ea9fa831 *data/tdata2.rda
+52154db56ab70cec05aa9f749f1a7ef2 *data/ttree.rda
+8459db652fa40e5eeec9720636dc7875 *data/ttree2.rda
+a194eebf1afbef54621c12218db01c5b *inst/CITATION
+6a85206c92e57e7d788d5a8a1de99128 *man/get_emp_freq.Rd
+4406fbe0ef01b7b26f746ab9cb751736 *man/print.dep_model.Rd
+3c3413346d7da8d843f601033073895d *man/run_dep_model.Rd
+4be8d0f93250848bafcb446b27995dd1 *man/scale_trees.Rd
+33dd77dfcc9eb58a52a8a4ddaef03a19 *man/tdata.Rd
+74642920669455cafed8ca1fcdcc6452 *man/tdata2.Rd
+3dc4e0daa1d7344a0a02b45f4abe2770 *man/ttree.Rd
+116fe550773884a3be3852db8c8cce02 *man/ttree2.Rd
